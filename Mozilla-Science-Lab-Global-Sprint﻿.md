@@ -1,6 +1,6 @@
 # 2015 Mozilla Science Lab Global Sprint
 
-* For more info on the Mozilla Science Lab Global Spring, see https://etherpad.mozilla.org/sciencelab-2015globalsprint
+* For more info on the Mozilla Science Lab Global Sprint, see https://etherpad.mozilla.org/sciencelab-2015globalsprint
 * For more info on VIVO's participation, see https://wiki.duraspace.org/pages/viewpage.action?pageId=69012155
 
 ## To participate:
